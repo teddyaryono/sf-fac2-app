@@ -1,0 +1,1 @@
+AWS Lambda's maximum timeout is 1,800 seconds (30 minutes). For functions using Lambda Managed Instances, asynchronous invocations and event source mapping invocations support a maximum of 5,400 seconds (90 minutes). https://docs.aws.amazon.com/sdk-for-python/v4/reference/clients/lambda/operations/update_function_configuration/
